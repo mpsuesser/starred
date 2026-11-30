@@ -598,6 +598,7 @@
 
 ## Others 
 
+- [kitlangton/awesome-macOS](https://github.com/kitlangton/awesome-macOS) -  A curated list of awesome applications, softwares, tools and shiny things for macOS.
 - [artouc/stop-describing-ui](https://github.com/artouc/stop-describing-ui) - An agent skill that strips explanatory copy out of user interfaces.
 - [cordiverse/paper](https://github.com/cordiverse/paper) - A Programming Paradigm for Spatiotemporal Composability
 - [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) - A skill file for removing AI tells from prose
@@ -998,7 +999,7 @@
 - [crestalnetwork/intentkit](https://github.com/crestalnetwork/intentkit) - IntentKit is an open-source, self-hosted cloud agent cluster that manages a collaborative team of AI agents for you.
 - [lastmile-ai/mcp-agent](https://github.com/lastmile-ai/mcp-agent) - Build effective agents using Model Context Protocol and simple workflow patterns
 - [coderamp-labs/gitingest](https://github.com/coderamp-labs/gitingest) - Replace 'hub' with 'ingest' in any GitHub URL to get a prompt-friendly extract of a codebase
-- [browser-use/browser-use](https://github.com/browser-use/browser-use) - Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hosted agent API.
+- [browser-use/browser-use](https://github.com/browser-use/browser-use) - Browser Use: open source browser agent infrastructure
 - [langgenius/dify](https://github.com/langgenius/dify) - Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without reb
 - [lsd-so/lsd-mcp](https://github.com/lsd-so/lsd-mcp) - LSD Model Context Protocol
 - [goauthentik/authentik](https://github.com/goauthentik/authentik) - The authentication glue you need.
@@ -1258,6 +1259,10 @@
 
 ## TypeScript 
 
+- [jakubkrehel/outtrue](https://github.com/jakubkrehel/outtrue) - Oxlint rules that keep code on the design system: tokens, props, imports and composition.
+- [modelcontextprotocol/ext-server-card](https://github.com/modelcontextprotocol/ext-server-card) - 
+- [devinjameson/stream-switcher](https://github.com/devinjameson/stream-switcher) - Floating macOS OBS Studio scene switcher built with Effect UI and Swift WKWebView
+- [nstudio/ns-effect-ui](https://github.com/nstudio/ns-effect-ui) - Effect UI for native iOS, Android, macOS, Windows and Linux
 - [doeixd/effect-email](https://github.com/doeixd/effect-email) - Effect-native transactional email for TypeScript: typed messages, durable delivery, providers, policies, SMTP, HTTP gateway, and workflows.
 - [rjdellecese/effect-units](https://github.com/rjdellecese/effect-units) - Typed quantities and unit conversions for Effect
 - [cursor/plugins](https://github.com/cursor/plugins) - Cursor plugin specification and official plugins

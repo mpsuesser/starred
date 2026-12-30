@@ -962,6 +962,7 @@
 
 ## awesome 
 
+- [neiii/awesome-blood](https://github.com/neiii/awesome-blood) - A curated list of apps, libraries, tools and articles for the Blood programming language
 - [checkfu/awesome-effect-ui](https://github.com/checkfu/awesome-effect-ui) - A curated list of packages, hosts, examples, tools, and guides for Effect UI, the Effect frontend library.
 - [foldhub/awesome-foldkit](https://github.com/foldhub/awesome-foldkit) - A list of projects, tools, and apps around Foldkit. Stars and downloads update automatically.
 - [ellisonleao/magictools](https://github.com/ellisonleao/magictools) - :video_game: :pencil: A list of Game Development resources to make magic happen.
@@ -1032,6 +1033,7 @@
 
 ## awesome-list 
 
+- [neiii/awesome-blood](https://github.com/neiii/awesome-blood) - A curated list of apps, libraries, tools and articles for the Blood programming language
 - [checkfu/awesome-effect-ui](https://github.com/checkfu/awesome-effect-ui) - A curated list of packages, hosts, examples, tools, and guides for Effect UI, the Effect frontend library.
 - [daftAI2026/awesome-jev](https://github.com/daftAI2026/awesome-jev) - Curated TypeSafe Jev / System One GitHub projects, open-source alternatives, and Jev news
 - [foldhub/awesome-foldkit](https://github.com/foldhub/awesome-foldkit) - A list of projects, tools, and apps around Foldkit. Stars and downloads update automatically.
@@ -1689,7 +1691,6 @@
 - [thedaviddias/Front-End-Performance-Checklist](https://github.com/thedaviddias/Front-End-Performance-Checklist) - 🎮 The only Front-End Performance Checklist that runs faster than the others
 - [heroui-inc/tailwind-variants](https://github.com/heroui-inc/tailwind-variants) - 🦄 Tailwindcss first-class variant API
 - [JoshK2/react-spinners-css](https://github.com/JoshK2/react-spinners-css) - Amazing collection of React spinners components with pure css
-- [hamidelgendy/arto](https://github.com/hamidelgendy/arto) - Arto is a type-safe, flexible class name management library designed for building scalable UIs with variants, states, and advanced conditional styling.
 - [h5bp/html5-boilerplate](https://github.com/h5bp/html5-boilerplate) - A professional front-end template for building fast, robust, and adaptable web apps or sites.
 - [lvwzhen/tools](https://github.com/lvwzhen/tools) - Tools Online
 
@@ -3750,6 +3751,7 @@
 
 ## others 
 
+- [IchoTolotos/bloodgrip](https://github.com/IchoTolotos/bloodgrip) - Camera moves with weight, for Bloodshot. Written in Blood, made for agents.
 - [batuhankarasakal/Skills](https://github.com/batuhankarasakal/Skills) - My original agent skills for design and building software.
 - [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) - A code-first film studio written in Blood
 - [raphaelsalaja/pond](https://github.com/raphaelsalaja/pond) - Your personal web archiver.
@@ -3885,7 +3887,7 @@
 - [mitsuhiko/agent-stuff](https://github.com/mitsuhiko/agent-stuff) - These are commands I use with agents, mostly Claude
 - [zenobi-us/pi-extension-config](https://github.com/zenobi-us/pi-extension-config) - 
 - [cv/pi-ssh-remote](https://github.com/cv/pi-ssh-remote) - Pi extension that redirects all file operations and commands to a remote host via SSH
-- [ben-vargas/pi-packages](https://github.com/ben-vargas/pi-packages) - Packages for Pi - extensions, skills, prompt templates, and themes.
+- [ben-vargas/pi-packages](https://github.com/ben-vargas/pi-packages) - Packages for Pi and plugins for Pi Roam - extensions, model providers, skills, prompt templates, and themes.
 - [ogulcancelik/pi-extensions](https://github.com/ogulcancelik/pi-extensions) - Extensions for pi, the terminal-based coding agent
 - [aliou/pi-harness](https://github.com/aliou/pi-harness) - My pi setup: tools and prompts for multi model agentic coding. This is overkill and might not work if you're not me.
 - [zenobi-us/bun-module](https://github.com/zenobi-us/bun-module) - 
@@ -4661,6 +4663,7 @@
 
 ## programming-language 
 
+- [neiii/awesome-blood](https://github.com/neiii/awesome-blood) - A curated list of apps, libraries, tools and articles for the Blood programming language
 - [erkamyaman/blood-native](https://github.com/erkamyaman/blood-native) - Build native iOS and Android apps in Blood with Expo. Up to 13× faster than React Native.
 - [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 - [hyun06000/AIL-old](https://github.com/hyun06000/AIL-old) - A programming language designed for AI as the primary author of code
